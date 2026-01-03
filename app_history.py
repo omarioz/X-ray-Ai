@@ -240,3 +240,6 @@ def get_statistics() -> Dict:
         'fracture_percentage': (fracture_count / len(history) * 100) if history else 0
     }
 
+
+
+

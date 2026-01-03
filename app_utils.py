@@ -270,3 +270,6 @@ def format_detection_summary(detections: List[Dict]) -> str:
     
     return summary
 
+
+
+
