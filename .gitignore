@@ -38,13 +38,7 @@ venv.bak/
 .ipynb_checkpoints
 *.ipynb
 
-# Model Checkpoints (Large files)
-checkpoints/
-checkpoints_detection/
-*.pth
-*.pt
-*.h5
-*.ckpt
+
 
 # Logs and outputs
 logs/
